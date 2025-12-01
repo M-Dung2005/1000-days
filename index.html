@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1000 Ngày Yêu Nhau ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Intro Screen - Envelope Opening -->
+    <div class="intro-screen" id="introScreen">
+        <div class="envelope-container" id="envelopeContainer">
+            <div class="envelope" id="envelope">
+                <div class="envelope-front" id="envelopeFront">
+                    <div class="envelope-flap" id="envelopeFlap">
+                        <div class="open-text" id="openText">Open ❤️</div>
+                    </div>
+                    <div class="envelope-body"></div>
+                </div>
+                <div class="envelope-back"></div>
+                <div class="letter" id="letter">
+                    <div class="letter-content">
+                        <h2 class="letter-title">1000 Days</h2>
+                        <p class="letter-subtitle">My Love ❤️</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="celebration-text" id="celebrationText">
+            <div class="celebration-hearts" id="celebrationHearts"></div>
+        </div>
+    </div>
+    
+    <div class="stars"></div>
+    <div class="hearts-container"></div>
+    <canvas id="particles"></canvas>
+    
+    <div class="container" id="mainContainer">
+        <div class="main-content">
+            <div class="title-section">
+                <h1 class="title" id="mainTitle">1000</h1>
+                <h2 class="subtitle">Ngày Yêu Nhau</h2>
+                <div class="heart-icon">❤️</div>
+            </div>
+            
+            <div class="countdown-section">
+                <div class="countdown-item">
+                    <div class="countdown-number" id="days">1000</div>
+                    <div class="countdown-label">Ngày</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="hours">00</div>
+                    <div class="countdown-label">Giờ</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="minutes">00</div>
+                    <div class="countdown-label">Phút</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="seconds">00</div>
+                    <div class="countdown-label">Giây</div>
+                </div>
+            </div>
+            
+            <div class="message-section">
+                <p class="message" id="loveMessage">
+                    Mỗi ngày bên em là một món quà, mỗi khoảnh khắc là một kỷ niệm đẹp. 
+                    1000 ngày đã trôi qua nhưng tình yêu của chúng ta vẫn nồng nàn như ngày đầu.
+                </p>
+            </div>
+            
+            <div class="photo-gallery-section">
+                <h3 class="section-title">Khoảnh Khắc Của Chúng Ta</h3>
+                <div class="photo-gallery">
+                    <div class="photo-item photo-left">
+                        <div class="photo-wrapper">
+                            <img alt="Nguyễn Mạnh Dũng" class="photo-image" id="photoLeft">
+                            <div class="photo-overlay">
+                                <p class="photo-label">Anh ❤️</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="photo-item photo-center">
+                        <div class="photo-wrapper">
+                            <img alt="Cả hai chúng ta" class="photo-image" id="photoCenter">
+                            <div class="photo-overlay">
+                                <p class="photo-label">Chúng Ta 💕</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="photo-item photo-right">
+                        <div class="photo-wrapper">
+                            <img alt="Đặng Thị Thu Huệ" class="photo-image" id="photoRight">
+                            <div class="photo-overlay">
+                                <p class="photo-label">Em ❤️</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="photo-instruction">💡 Nhấp vào ảnh để thay đổi ảnh của bạn</p>
+            </div>
+            
+            <div class="memories-section">
+                <h3 class="section-title">Những Kỷ Niệm Đẹp</h3>
+                <div class="memories-grid">
+                    <div class="memory-card">
+                        <div class="memory-icon">💕</div>
+                        <h4>Ngày Đầu Tiên</h4>
+                        <p>Khoảnh khắc chúng ta gặp nhau</p>
+                    </div>
+                    <div class="memory-card">
+                        <div class="memory-icon">🌹</div>
+                        <h4>Lần Đầu Nói Yêu</h4>
+                        <p>Ba từ đơn giản nhưng ý nghĩa vô cùng</p>
+                    </div>
+                    <div class="memory-card">
+                        <div class="memory-icon">✨</div>
+                        <h4>Những Kỷ Niệm</h4>
+                        <p>Hàng ngàn khoảnh khắc đáng nhớ</p>
+                    </div>
+                    <div class="memory-card">
+                        <div class="memory-icon">🎉</div>
+                        <h4>Hôm Nay</h4>
+                        <p>1000 ngày yêu nhau - một cột mốc đặc biệt</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="button-section">
+                <button class="love-button" id="confettiBtn">🎊 Bắn Pháo Hoa</button>
+                <button class="love-button" id="heartBtn">💖 Gửi Trái Tim</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="floating-hearts"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
